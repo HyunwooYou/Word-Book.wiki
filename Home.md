@@ -2,7 +2,7 @@
 ### Reason for Program Design
 영문 학과 지인으로부터 단어를 효율적으로 외울 수 있는 단어장 사이트 개발을 요청받음. 
 
-![](https://drive.google.com/drive/folders/14LT2z5d846_K__fWf5AqlfLJdCDn5GHe)
+![](https://lh3.google.com/u/0/d/1uK3ny8xp4G2zc9SBVFb8LoUh2EpzasZO=w1842-h967-iv1)
 
 ### FUNCTIONS
 1. Shuffle : 랜덤하게 단어장 순서 재구성
