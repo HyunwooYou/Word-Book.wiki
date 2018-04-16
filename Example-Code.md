@@ -23,7 +23,7 @@
       
       // Detect all keyboard event. 
           $(document).keydown(function(event) {			
-			
+
           switch(event.keyCode) {
               case 17 : // Ctrl
                   shuffleBook();
@@ -44,4 +44,4 @@
                   console.log("DOWN");				
                   break;															
           }		  
-      });			
+      });
