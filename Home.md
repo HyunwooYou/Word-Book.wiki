@@ -5,6 +5,7 @@
 
 ![](https://lh3.googleusercontent.com/xi0Pi_hbYEaD6DBZs0TAz-vgmKkv2mDDQTe1b5AGVG-m-aDqLQAKfBDo-mctGAli2YSGPs8ony6l7WiuBfUhHcBS0G3t3jA6Z5YU9iKcNXY5YZ7a3LnAszIIxid80EyOn-U5x65oQNE8jzB6euQD3GjX1JSLlXDJ3XMYiSnZzGVBDDm-H-h0uXZbLW61AFYS-t8tIq1wlnHP_FX3xfJG3NcoHxK8-etUbvTFCte-JzZ3nJz1jsS3IW-uJQF6lrEucnj_GhTSa9HNF-qJkmZ5gv_cZUhDGS69XpPFqoHCUusNKNvEL_v0QSGm6SVZyBzLhwTTC8ZVchKznYQUfgmPWb33jEzHlvZ5J5yyU9cubzO9UTKs1Eu3rWcM23okJ9xIkq5Op-aa7LRNGG7yovSdN01z4PNFKfhvQauo-6fLGsU5_7yb3dXN-8Fe6O6fMfIstd8GHZEGcIKv3bADEeXwvpUqlMV2Se6LmBigEkmXRVreb2686xsMEHmy2AdyJWTug_73H7GGiWYMTxwKDS2pC_JBEQzZZ78VWWtlzTCmxrpVRbs96zyiJwCRwxsSYiiG=w1661-h741)
 [This App only works in chrome.]
+
 <br><br><br> 
 
 ### FUNCTIONS
@@ -16,7 +17,3 @@
 6. Previous : 이전 단어
 7. Next : 다음 단어
 8. Description : 모든 기능을 설명
-
-
-
-
