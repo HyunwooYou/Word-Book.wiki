@@ -42,6 +42,6 @@
                   break;
               case 40 : // Down arrow
                   console.log("DOWN");				
-                  break;															
+                  break;				
           }		  
       });
