@@ -1,28 +1,21 @@
 ## The mathematical formulas used in the application
 
-### 1. Inclination
+### 1. LocalStorage 
 
-- 그래프 진폭을 파악하기 위해 기울기가 사용됩니다. 기울기가 양수에서 음수도 바뀌는 시점, 음수에서 양수로 바뀌는 시점의 에너지 값 차이를 진폭으로 설정합니다. 
-      
-      /**
-      * 기울기를 반환한다.
-      * @param prevX : 현재 X 값에서 -10을 한 값.
-      * @param prevY : 이전 에너지 값.
-      * @param currX : 이전 X 값에서 +10을 한 값.
-      * @param currY : 현재 에너지 값.
-      * @return 기울기.
-      */
-      private int getInclination(int prevX, int prevY, int currX, int currY) {
-         int inclination;
+- 로컬스토리지. 
 
-         if((currX - prevX) != 0){ // ArithmeticException : divide by zero.
-             inclination = (int)(((float)(currY - prevY)/(float)(currX - prevX))*10);
-         }else{
-             inclination = 0;
-         }
-
-         return inclination;
-      }
+      if(localStorage.getItem("book")) {		
+          book = JSON.parse(localStorage.getItem("book"));
+          bookArray = Object.values(book); 
+			
+          console.log("Bring book from localstorage.");
+          
+      }else {
+          book = new Object();			
+          localStorage.setItem("book", JSON.stringify(book));
+			
+          console.log("Make new book.");
+      }		
 
 ***
 ### 2. Standard Deviation
