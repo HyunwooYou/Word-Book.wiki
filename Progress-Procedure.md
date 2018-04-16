@@ -10,7 +10,7 @@ English로 표시된 input 박스에 영어 단어를 입력한 뒤에 Enter키�
 ## Do test
 
 ![](https://lh3.googleusercontent.com/SPZcgHX-3Iy2rO-8al4QnnviJoUAimP7dHTfkgJ7WSoz3FRIsawoMTU0DMiZdrYsOOV_b1LdgaZRr6vogRTEqlEbAc3kZyzaER6MsVybCllVS7aRxHH1O_cqtKeXw5N4btmBAMObyz7vwmVSa1XZxfxbOyynSK2j5wxFg-UljIHkRqFZNoPslLxkD4obfyo-1inYAFIYm7H_KF9lBEP3P1jCfSf1pPk_MbLvpK1tFWHES9IUMVhZqVbAQ8LHVtfOwBnuE0s8M0SN9Z67BdmmT-Wt2m-zdpYF7RaibfmmIAe8qSob6kXmML0z42CqrIkni9-wlfxj4skIKPeeh2q_8NBAEijs8VLLFuX-rXAuJ8sEVqZr8hiYmFFl6ivWqW_KVKhL6Z-mWL8r8lUL0G-u9K1wTCJ4j2i4ADo5sWB447gfg8n5VZ2DKvWMfpenEOwI8pb8M28QRP09XB2a2ntHhIc0HBo_FpRkZHFIsJ4kx6Vcqp0-Dl9mngPrFuwDpI9sRqihfwUHTM2vlrww9P0-3eSnaUYucq9r1Cw3sqav0pe0pIzlDIZnkGx-IuV8PnUO=w1843-h966)
-Next 버튼을 누르면 단어 테스트가 시작됩니다. Previous 버튼으로 이전 테스트 단어를 확인할 수 있습니다. 익숙한 순서로 단어가 나오는 기존의 어플과는 다르게 순서에 관계없이 랜덤하게 영어 단어가 나타납니다. 사용자가 영어 단어를 모를 경우 Meaning 버튼을 통해 단어 뜻을 보거나 Check 버튼을 눌러서 단어를 외우지 못했음을 기록합니다. 실시간으로 Check 버튼 이벤트에 따라서 단어를 외우지 못한 횟수를 의미하는 Count가 증가합니다. 
+Next 버튼을 누르면 단어 테스트가 시작됩니다. Previous 버튼으로 이전 테스트 단어를 확인할 수 있습니다. 익숙한 순서로 단어가 나오는 기존의 어플과는 다르게 순서에 관계없이 랜덤하게 영어 단어가 나타납니다. 사용자가 영어 단어를 모를 경우 Meaning 버튼을 통해 단어 뜻을 보거나 Check 버튼을 눌러서 단어를 외우지 못했음을 기록합니다. 우측 단어장 목록에서도 Check 정보가 실시간으로 변경됩니다. 
 <br><br><br>
 
 ## Delete word in word book 
