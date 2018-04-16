@@ -12,6 +12,7 @@
 5. Meaning : 단어의 의미를 보여줌 
 6. Previous : 이전 단어
 7. Next : 다음 단어
+8. Description : 모든 기능을 설명
 
 
 
