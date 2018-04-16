@@ -2,7 +2,7 @@
 
 ### 1. JSon type in LocalStorage 
 
-- 로컬스토리지. 
+- Json type 단어장을 LocalStorage에 저장
 
       if(localStorage.getItem("book")) {		
           book = JSON.parse(localStorage.getItem("book"));
