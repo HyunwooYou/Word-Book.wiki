@@ -1,6 +1,6 @@
 ## The mathematical formulas used in the application
 
-### 1. JSon type in LocalStorage 
+### 1. Json type in LocalStorage 
 
 - Json type 단어장을 LocalStorage에 저장
 
